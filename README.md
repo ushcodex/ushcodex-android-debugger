@@ -7,7 +7,7 @@
 **A powerful, open-source Android device control and debugging suite.**
 
 Mirrors, controls and debugs Android devices from your PC — the scrcpy screen is **embedded right inside the app** with a collapsible control sidebar.
-Native Tkinter GUI (no Electron), warm light theme matching [ushcodex.tech](https://ushcodex.tech), powered by **ADB** and **scrcpy**.
+Native Tkinter GUI (no Electron), warm light theme matching [ushcodex.vercel.app](https://ushcodex.vercel.app), powered by **ADB** and **scrcpy**.
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
@@ -119,6 +119,6 @@ scrcpy and ADB are external tools by [Genymobile](https://github.com/Genymobile/
 
 <div align="center">
 
-**Made with 🧡 + 💜 by [Ushcodex Technologies](https://ushcodex.tech)**
+**Made with 🧡 + 💜 by [Ushcodex Technologies](https://ushcodex.vercel.app)**
 
 </div>
